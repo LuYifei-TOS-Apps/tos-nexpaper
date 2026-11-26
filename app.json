@@ -1,0 +1,38 @@
+{
+  "id": "nexpaper",
+  "recipe": "nexpaper-v1",
+  "version": "1.12.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-nexpaper#readme",
+  "official": "https://github.com/DerKezorm/nexpaper",
+  "platforms": [
+    "x86_64",
+    "aarch64"
+  ],
+  "category": [
+    "Utilities"
+  ],
+  "languages": {
+    "en-us": {
+      "name": "NexPaper",
+      "auth": "DerKezorm and contributors",
+      "descript": "Archive and organize household documents with local OCR and search on your NAS.",
+      "important": "Use port 19156 on a trusted network. Retrieve the protected setup code before creating the first account.",
+      "release_note": "Initial TOS package for NexPaper 1.12.0."
+    },
+    "zh-cn": {
+      "name": "NexPaper",
+      "auth": "DerKezorm 及贡献者",
+      "descript": "将家庭文档归档在 NAS 上，并使用本地 OCR 和搜索。",
+      "important": "请在可信网络使用 19156 端口。从受保护的目录读取首次设置代码。",
+      "release_note": "NexPaper 1.12.0 的首个 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "NexPaper",
+      "auth": "DerKezorm 及貢獻者",
+      "descript": "將家庭文件歸檔至 NAS，並使用本機 OCR 和搜尋。",
+      "important": "請在可信網絡使用 19156 連接埠。從受保護的目錄讀取首次設定代碼。",
+      "release_note": "NexPaper 1.12.0 的首個 TOS 安裝套件。"
+    }
+  }
+}
